@@ -1,0 +1,57 @@
+body{
+    background-color: black;
+}
+header .container{
+    background-color: darkorange;
+    padding: 20px 5px;
+}
+header{
+    margin-top:30px ;
+    position: fixed;
+    width: 100%;
+    z-index: 2;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+    margin-bottom: 0px;
+}
+header .menu li a{
+    color: white;
+}
+.foodCard{
+    width: 100%;
+    height: 330px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    object-fit: cover;
+    object-position: center;
+    transition: all 0.3s;
+}
+.foodCard:hover{
+    border: 3px solid darkorange;
+}
+.foodCard img{
+    width: 100%;
+    height: 100%;
+}
+.lable{
+    width: 155px;
+    height: 45px;
+    background-color: rgba(255, 140, 0,90%);
+    position: absolute;
+    border-radius: 10px 10px 0px 0px;
+    bottom: -20px;
+    
+    left: 80px;
+}
+.foodDetails{
+    padding: 70px 0px;
+    
+}
+.foodDetails img{
+    border-radius:15px ;
+}
